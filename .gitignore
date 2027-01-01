@@ -1,0 +1,9 @@
+/target/
+/.codex/config.toml
+/test_get_dialogs.py
+/get_dialogs_test/
+.env
+.env.*
+*.session
+*.session-*
+*.sqlite*
